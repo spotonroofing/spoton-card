@@ -2,7 +2,8 @@
 
 Moved out of the planners' rules on Dec 25, 2026, because these say what the app does. A line leaves this page once it is built and checked; the code is the truth from then on. Where the app and a line differ, the newest of his own words wins, and this project's planner settles it.
 
-## The app does something else today
+Nothing is open.
 
-- Roster sync source is flag-selected via `ROSTER_SOURCE` on Railway: unset or `sheet` = Google Sheets (current), `core` = SpotOn Core keyed API. Cutover is an env-var flip plus an admin-dashboard sync run; rollback is deleting the var.
-  - Today, checked Dec 25, 2026: Sync always uses SpotOn Core. ROSTER_SOURCE is never read, the Google Sheets path is gone, and deleting the variable rolls nothing back.
+## Settled
+
+- Roster source switch (`ROSTER_SOURCE`, Google Sheets or SpotOn Core): dropped Dec 26, 2026. Willem's order of Nov 16, 2026 (only people on the current roster are kept anywhere) replaced it, and the app has read only SpotOn Core since commit 6182bb3. There is no way back to the sheet by a setting.
